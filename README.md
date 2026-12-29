@@ -71,17 +71,7 @@
 
 ---
 
-## 🏆 Certifications & Experience
 
-- 💼 **AI / ML Virtual Intern** — *Edunet Foundation (AICTE & IBM SkillsBuild)* · Jan–Feb 2026
-- 🗄️ **Databases for Developers (91% Excellence)** — *Oracle Dev Gym*
-- 📊 **Introduction to Data Science** — *Cisco Networking Academy*
-- 📈 **Certified Data Analyst Foundations** — *School of AI & Udemy*
-- 🤖 **Introduction to Artificial Intelligence** — *Simplilearn SkillUp*
-- 🎓 **TCS iON Career Edge** — *Young Professional Certification*
-- 🛡️ **EKAIVA Hackathon 2025 (Cybersecurity)** — *Agamya Cyber Tech & IEEE @ SDMCET Dharwad*
-
----
 
 ## 📫 Connect With Me
 
